@@ -13,6 +13,10 @@ Project for the Microprocessors course at the German University in Cairo, Winter
 - Executes with per-operation latencies, then writes results back in FIFO order on the common data bus
 - Shows the reservation stations, buffers, register status, memory and the instruction timing table after each cycle, in a window or as text
 
+## Architecture
+
+![Modelled hardware: instruction queue, FP register file with register status, load and store buffers, add/sub and mul/div reservation stations, data memory, FP adder and multiplier, common data bus](docs/architecture.drawio.svg)
+
 ## Run
 
 Java 17 or newer. No other dependencies.
