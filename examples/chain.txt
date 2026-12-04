@@ -1,0 +1,13 @@
+# Five loads, four
+# buffers, then a chain
+# through address 200.
+L.D F1 100
+L.D F2 100
+L.D F3 100
+L.D F4 100
+L.D F5 100
+ADD.D F6 F1 F2
+MUL.D F7 F6 F3
+S.D F7 200
+L.D F8 200
+DIV.D F9 F8 F6

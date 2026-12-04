@@ -1,0 +1,22 @@
+# Configuration of the simulator. Read from the working directory if it exists.
+# These are the defaults, the simulator uses the same values without this file.
+
+# execution time in cycles
+latency.add = 4
+latency.sub = 4
+latency.mul = 4
+latency.div = 4
+latency.load = 4
+latency.store = 4
+
+# number of reservation stations and buffers
+stations.add = 4
+stations.mul = 4
+buffers.load = 4
+buffers.store = 4
+
+# initial data memory: memory.<address> = value (addresses 0 to 1023, the rest is 0)
+memory.100 = 50.5
+
+# initial registers: register.F<number> = value (F0 to F31, the rest is 0)
+# register.F4 = 2
